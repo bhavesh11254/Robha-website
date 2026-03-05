@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROBHA | Own Your Aura</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:black;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:black;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:28px;
+letter-spacing:4px;
+font-weight:bold;
+color:#ff6a00;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li{
+cursor:pointer;
+opacity:0.8;
+}
+
+nav ul li:hover{
+opacity:1;
+}
+
+.cart{
+background:#ff6a00;
+padding:8px 14px;
+border-radius:20px;
+color:black;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:80px;
+letter-spacing:8px;
+}
+
+.hero p{
+opacity:0.7;
+margin-top:10px;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 28px;
+border:none;
+background:#ff6a00;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:80px 10%;
+}
+
+.products h2{
+text-align:center;
+margin-bottom:50px;
+font-size:40px;
+letter-spacing:4px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.price{
+color:#ff6a00;
+margin-top:5px;
+}
+
+.add{
+margin-top:10px;
+width:100%;
+padding:10px;
+border:none;
+background:#ff6a00;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:80px;
+padding:40px;
+text-align:center;
+border-top:1px solid #222;
+opacity:0.6;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:45px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">ROBHA</div>
+
+<ul>
+<li>Home</li>
+<li>Shop</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+
+<div class="cart">Cart: <span id="cart-count">0</span></div>
+
+</nav>
+
+<section class="hero">
+
+<h1>ROBHA</h1>
+<p>Own Your Aura</p>
+
+<button class="btn">Explore Collection</button>
+
+</section>
+
+
+<section class="products">
+
+<h2>Latest Drop</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<h3>ROBHA Oversized Tee</h3>
+<p class="price">$39</p>
+<button class="add" onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1">
+<h3>ROBHA Street Hoodie</h3>
+<p class="price">$79</p>
+<button class="add" onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975922203-b9f6a7c2e33b">
+<h3>ROBHA Jacket</h3>
+<p class="price">$120</p>
+<button class="add" onclick="addCart()">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 ROBHA Clothing  
+Own Your Aura
+
+</footer>
+
+
+<script>
+
+let cart = 0;
+
+function addCart(){
+
+cart++;
+
+document.getElementById("cart-count").innerText = cart;
+
+}
+
+</script>
+
+</body>
+</html>
